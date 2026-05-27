@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unternehmensvergleich | SustainAudit</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Playfair+Display:wght도700&display=swap" rel="stylesheet">
+    <style>
+        .detail-container { padding: 8rem 5% 4rem; max-width: 1100px; margin: 0 auto; }
+        .detail-header { text-align: center; margin-bottom: 3rem; }
+        .detail-header h1 { font-size: 3rem; color: var(--primary); margin-bottom: 1rem; }
+        .comparison-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+        .company-card { padding: 2rem; border-radius: 20px; background: #fdfaf5; border: 1px solid #ddd; }
+        .company-card.green { border-top: 10px solid var(--accent-dark); }
+        .company-card.red { border-top: 10px solid #e74c3c; }
+        .company-card h2 { font-size: 2rem; margin-bottom: 1rem; }
+        .strategy-list { list-style: none; padding: 0; }
+        .strategy-list li { margin-bottom: 0.8rem; padding-left: 1.5rem; position: relative; }
+        .strategy-list li::before { content: "•"; color: var(--accent-dark); position: absolute; left: 0; font-weight: bold; }
+        .back-btn { display: inline-block; margin-top: 3rem; padding: 1rem 2rem; background: var(--accent-dark); color: white; text-decoration: none; border-radius: 50px; font-weight: 700; text-align: center; width: 100%; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Sustain<span class="accent">Audit</span></div>
+            <ul><li><a href="index.html">Home</a></li></ul>
+        </nav>
+    </header>
+    <div class="detail-container">
+        <div class="detail-header">
+            <h1>Unternehmensanalyse</h1>
+            <p>Ein direkter Vergleich: Echte Strategie vs. Massenproduktion</p>
+            <div class="underline" style="margin: 0 auto 2rem;"></div>
+        </div>
+        <div class="comparison-grid">
+            <div class="company-card green">
+                <h2>Patagonia</h2>
+                <p><strong>Ansatz:</strong> Radikale Transparenz und Systemveränderung.</p>
+                <ul class="strategy-list">
+                    <li>"Don't buy this jacket" - Anti-Konsum Kampagnen</li>
+                    <li>WC-Zertifizierungen und faire Löhne</li>
+                    <li>Reparatur-Service zur Lebensdauerverlängerung</li>
+                    <li>Gewinnspenden an Umweltorganisationen</li>
+                </ul>
+            </div>
+            <div class="company-card red">
+                <h2>Shein</h2>
+                <p><strong>Ansatz:</strong> Ultra-Fast-Fashion durch Algorithmen.</p>
+                <ul class="strategy-list">
+                    <li>Tausende neue Designs pro Tag</li>
+                    <li>Extrem niedrige Preise durch optimierte Lieferketten</li>
+                    <li>Mangelnde Transparenz über Arbeitsbedingungen</li>
+                    <li>Hoher ökologischer Fußabdruck durch Überproduktion</li>
+                </ul>
+            </div>
+        </div>
+        <div class="detail-content" style="margin-top: 3rem;">
+            <h3>Kritische Bewertung</h3>
+            <p>Während Patagonia versucht, das Geschäftsmodell an den Planeten anzupassen, nutzt Shein die Effizienz der digitalen Lieferkette, um den Konsum zu maximieren. Hier wird deutlich: CSR ist kein "Add-on", sondern muss im Kern des Geschäftsmodells verankert sein.</p>
+        </div>
+        <a href="index.html" class="back-btn">← Zurück zur Analyse</a>
+    </div>
+</body>
+</html>
